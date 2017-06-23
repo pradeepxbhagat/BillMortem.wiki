@@ -9,6 +9,14 @@ Features:
     Search by amount
     Search term selection by mouse
 
-Single word search:
+**Single word search:**
+![Single term](https://github.com/pradeepxpankaj/BillMartam/blob/master/src/main/res/single_termpng.png)
+ **Multiple-word search**
+![multi term](https://github.com/pradeepxpankaj/BillMartam/blob/master/src/main/res/multi_term.png)
+**Search by date**
+![date search](https://github.com/pradeepxpankaj/BillMartam/blob/master/src/main/res/date.png)
+**Search by amount**
+![](https://github.com/pradeepxpankaj/BillMartam/blob/master/src/main/res/amount.png)
+
 
 
