@@ -3,9 +3,13 @@ Currently, this is supported only for HDFC and CITI credit card bill.
 
 Features:
     Single word search
+
     Multiple-word search
+
     Search by date
+
     Search by amount
+
     Search term selection by mouse
 
 **Single word search:**
