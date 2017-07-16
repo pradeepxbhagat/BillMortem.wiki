@@ -16,7 +16,7 @@ Features:
 
     Full PDF viewer
 
-![](https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/1.png)
+![](https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/1.png=250X250)
 
 ![](https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/2.png)
 
