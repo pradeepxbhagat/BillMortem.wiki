@@ -15,7 +15,7 @@ Features:
     Search term selection by mouse
 
     Full PDF viewer
-<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/3.png" alt="pdf chooser" width="800px" height="600px">
+<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/3.png" alt="pdf chooser" width="700px" height="600px">
 
 ![](https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/1.png)
 
