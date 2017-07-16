@@ -3,10 +3,10 @@ Currently, this is supported only for HDFC and CITI credit card bill.
 
 Caching of parsed transaction is supported for fast retrieval of the transaction. The searching algorithm has been updated to KMP Algorithm. 
 
-Main screen - Displays previously selected pdf and let user to open the new one. Caching is implemented if user want then the pdf can be loaded from cache also.
+Displays previously selected pdf and let user to open the new one. Caching is implemented if user want then the pdf can be loaded from cache also.
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/1.png" alt="pdf chooser" width="320px" height="240px">
 
-Password dialog - Password dialog is prompted for password protedted file.
+Password dialog is prompted for password protedted file.
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/2.png" alt="pdf chooser" width="320px" height="240px">
 
 Pdf reader view - Displays all the transactions in the selected pdf in the left pane and distinct transactions with expenditure in the form of Pie chart on the right. The user can search by selecting terms in the transactions which are displayed in the left section or writing words on the search bar. The user can also view the selected pdf content as a raw format. The user can clean cache and enable/disable loading of new pdf file from cache.
