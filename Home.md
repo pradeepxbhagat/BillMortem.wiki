@@ -6,6 +6,7 @@ Currently, this is supported only for HDFC, CITI and ICICI credit card bill.
 
 Caching of parsed transaction is supported for fast retrieval of the transaction. The searching algorithm has been updated to KMP Algorithm. 
 
+**Screens:**
 Displays previously selected pdf and let user to open the new one. Caching is implemented if user want then the pdf can be loaded from cache also.
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/1.png" alt="pdf chooser" width="320px" height="240px">
 
@@ -21,7 +22,7 @@ The user is presented with all the total expenditure for the common transactions
 The user can search by date, word, and amount.
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/5.png" alt="pdf chooser" width="600px" height="400px">
 
-Features:
+**Features:**
 
     Analytics
 
