@@ -17,7 +17,7 @@ Pdf reader view - Displays all the transactions in the selected pdf in the left 
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/3.png" alt="pdf chooser" width="600px" height="400px">
 
 The user is presented with all the total expenditure for the common transactions which may have happened at the same place(shop, marts etc) but the description text for those transactions are not same. Which can be achived by clicking <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/img_analytics.png" alt="pdf chooser" width="24px" height="24px">
-<img src="https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/res/4.png" alt="pdf chooser" width="600px" height="400px">
+<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/4.png" alt="pdf chooser" width="600px" height="400px">
 
 The user can search by date, word, and amount.
 <img src="https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/res/5.png" alt="pdf chooser" width="600px" height="400px">
