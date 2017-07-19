@@ -16,7 +16,7 @@ Password dialog is prompted for password protected file.
 Pdf reader view - Displays all the transactions in the selected pdf in the left pane and distinct transactions with expenditure in the form of Pie chart on the right. The user can search by selecting terms in the transactions which are displayed in the left section or writing words on the search bar. The user can also view the selected pdf content as a raw format. The user can clean cache and enable/disable loading of new pdf file from cache.
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/3.png" alt="pdf chooser" width="600px" height="400px">
 
-The user is presented with all the total expenditure for the common transactions which may have happened at the same place(shop, marts etc) but the description text for those transactions are not same. Which can be achived by clicking <imgsrc="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/img_analytics.png" alt="pdf chooser" width="24px" height="24px">
+The user is presented with all the total expenditure for the common transactions which may have happened at the same place(shop, marts etc) but the description text for those transactions are not same. Which can be achived by clicking <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/img_analytics.png" alt="pdf chooser" width="24px" height="24px">
 <img src="https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/res/4.png" alt="pdf chooser" width="600px" height="400px">
 
 The user can search by date, word, and amount.
