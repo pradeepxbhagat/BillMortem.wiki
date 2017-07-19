@@ -20,7 +20,7 @@ The user is presented with all the total expenditure for the common transactions
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/4.png" alt="pdf chooser" width="600px" height="400px">
 
 The user can search by date, word, and amount.
-<img src="https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/res/5.png" alt="pdf chooser" width="600px" height="400px">
+<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/5.png" alt="pdf chooser" width="600px" height="400px">
 
 **Features:**
 
