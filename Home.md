@@ -2,7 +2,8 @@ BillMortem is a utility which helps the user to do a postmortem on credit card b
 Currently, this is supported only for HDFC, CITI and ICICI credit card bill.
 
 **Intelligent report** uses artificial intelligence to provide a chart which displays grouped transaction even though their model (description or vendor is different). For accessing the functionality user need to select 
-<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/img_analytics.png" alt="pdf chooser" width="24px" height="24px"> in the Pdf viewer screen
+<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/res/img_analytics.png" alt="pdf chooser" width="24px" height="24px"> in the Pdf viewer screen.
+
 Caching of parsed transaction is supported for fast retrieval of the transaction. The searching algorithm has been updated to KMP Algorithm. 
 
 Displays previously selected pdf and let user to open the new one. Caching is implemented if user want then the pdf can be loaded from cache also.
