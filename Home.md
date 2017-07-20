@@ -54,7 +54,5 @@ The user can search by date, word, and amount.
 
     Full PDF viewer
 
-
-<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/qrcode_paytm.png" width="130px height="130px"/>
-
-<img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="100px" height="35px"/>     
+<h1>Donate for :beer: :grin: <img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="100px" height="35px"/> </h1>   
+<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/qrcode_paytm.png" alt= "paytm Qr code "width="130px height="130px"></img>
