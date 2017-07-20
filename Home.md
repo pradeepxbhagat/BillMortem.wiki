@@ -6,14 +6,16 @@ Currently, this is supported only for HDFC, CITI and ICICI credit card bill.
 
 Caching of parsed transaction is supported for fast retrieval of the transaction. The searching algorithm has been updated to KMP Algorithm. 
 
-<h2></h2>
-<b>Download <a href="https://github.com/pradeepxpankaj/BillMortem/blob/master/executables/BillMortem_jar.zip">link</a> </b>
+<h2>Download</h2>
+<b>Direct Download :<a href="https://www.dropbox.com/s/mz7r6f20esepfr7/BillMortem_jar.zip?dl=0"><img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/img_download.png" alt="pdf chooser" width="32px" height="32px"></a> </b>
+
+<b>Download :<a href="https://github.com/pradeepxpankaj/BillMortem/blob/master/executables/BillMortem_jar.zip"><img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/img_download.png" alt="pdf chooser" width="32px" height="32px"></a> </b>
 
 Sample pdf files: https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/res
 
-Password: 1234
+<b>Password: 1234</b>
 
-<h2>Screens:</h2>
+<h2>Screens</h2>
 
 Displays previously selected pdf and let the user open the new one. Caching is implemented if the user wants then the pdf can be loaded from cache also.
 
@@ -36,7 +38,7 @@ The user can search by date, word, and amount.
 
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/5.png" alt="pdf chooser" width="600px" height="400px">
 
-<h2>Features:</h2>
+<h2>Features</h2>
 
     Analytics
 
