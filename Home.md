@@ -54,4 +54,4 @@ The user can search by date, word, and amount.
 
     Full PDF viewer
 
-<h1>Donate for beer <img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="50px" height="100px">    <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/java/res/qrcode_paytm.png"></>
+<h1>Donate for beer <img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="100px" height="35px">    <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/java/res/qrcode_paytm.png"></>
