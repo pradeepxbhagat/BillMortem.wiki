@@ -53,6 +53,5 @@ The user can search by date, word, and amount.
 
 Donate for :beer: :grin:
 <h1></h1> 
-<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/qrcode_paytm.png" alt= "paytm Qr code "width="130px height="130px"></img>
-
-<img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="100px" height="15px"/>
+<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/qrcode_paytm.png" alt= "paytm Qr code "width="130px height="130px"></img><br/>
+<img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="125px" height="22px"/>
