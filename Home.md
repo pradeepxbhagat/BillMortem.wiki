@@ -53,3 +53,5 @@ The user can search by date, word, and amount.
     Search term selection by mouse
 
     Full PDF viewer
+
+<h1>Donate for beer <img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="24px" height="24px">    <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/res/5.png"></>
