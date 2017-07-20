@@ -54,5 +54,5 @@ The user can search by date, word, and amount.
 
     Full PDF viewer
 
-<h3>Donate for Beer <img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="100px" height="35px"/>      
-<img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/qrcode_paytm.png" width="150px height="150px"></h3>
+<h3><img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/qrcode_paytm.png" width="130px height="130px"> Donate for Beer <img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="100px" height="35px"/>      
+</h3>
