@@ -7,9 +7,9 @@ Currently, this is supported only for HDFC, CITI and ICICI credit card bill.
 Caching of parsed transaction is supported for fast retrieval of the transaction. The searching algorithm has been updated to KMP Algorithm. 
 
 <h2>Download</h2>
-<b>Direct Download :<a href="https://www.dropbox.com/s/11eyraw6v4xskbq/BillMortem_jar.zip?dl=0"><img src="https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/img_download.png" alt="pdf chooser" width="32px" height="32px"></a> </b>
+<b>Direct Download :<a href="https://www.dropbox.com/s/11eyraw6v4xskbq/BillMortem_jar.zip?dl=0"><img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/img_download.png" alt="pdf chooser" width="32px" height="32px"></a> </b>
 
-<b>Download :<a href="https://github.com/pradeepxpankaj/BillMortem/blob/master/executables/BillMortem_jar.zip"><img src="https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/img_download.png" alt="pdf chooser" width="32px" height="32px"></a> </b>
+<b>Download :<a href="https://github.com/pradeepxpankaj/BillMortem/blob/master/executables/BillMortem_jar.zip"><img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/img_download.png" alt="pdf chooser" width="32px" height="32px"></a> </b>
 
 Sample pdf files: https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/res
 
@@ -54,4 +54,4 @@ The user can search by date, word, and amount.
 
     Full PDF viewer
 
-<h1>Donate for beer <img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="100px" height="35px">    <img src="https://github.com/pradeepxpankaj/BillMortem/tree/master/src/main/resources/qrcode_paytm.png" width="100px height="100px"></img>
+<h1>Donate for beer <img src="https://seeklogo.com/images/P/paytm-logo-EC097E9287-seeklogo.com.png" width="100px" height="35px">    <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/qrcode_paytm.png" width="100px height="100px"></img>
