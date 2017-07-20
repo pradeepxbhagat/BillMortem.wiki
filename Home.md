@@ -18,6 +18,7 @@ Sample pdf files: https://github.com/pradeepxpankaj/BillMortem/tree/master/src/m
 <h2>Screens</h2>
 Displays previously selected pdf and let the user open the new one. Caching is implemented if the user wants then the pdf can be loaded from cache also.
 
+<img src=https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/screen_shots/1.png" width="320px" height="240px">
 <h2></h2>
 Password dialog is prompted for password protected file.
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/screen_shots/2.png" alt="pdf chooser" width="320px" height="240px">
