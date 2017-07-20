@@ -18,11 +18,8 @@ Sample pdf files: https://github.com/pradeepxpankaj/BillMortem/tree/master/src/m
 <h2>Screens</h2>
 Displays previously selected pdf and let the user open the new one. Caching is implemented if the user wants then the pdf can be loaded from cache also.
 
-<img src=https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/screen_shots/1.png" width="320px" height="240px">
 <h2></h2>
 Password dialog is prompted for password protected file.
-
-
 <img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/screen_shots/2.png" alt="pdf chooser" width="320px" height="240px">
 <h2></h2>
 Pdf reader view - Displays all the transactions in the selected pdf in the left pane and distinct transactions with expenditure in the form of Pie chart on the right. The user can search by selecting terms in the transactions which are displayed in the left section or writing words on the search bar. The user can also view the selected pdf content as a raw format. The user can clean cache and enable/disable loading of new pdf file from cache.
