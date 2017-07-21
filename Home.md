@@ -11,7 +11,7 @@ Caching of parsed transaction is supported for fast retrieval of the transaction
 
 <b>Download :<a href="https://github.com/pradeepxpankaj/BillMortem/blob/master/executables/BillMortem_jar.zip"><img src="https://github.com/pradeepxpankaj/BillMortem/blob/master/src/main/resources/img_download.png" alt="pdf chooser" width="32px" height="32px"></a> </b>
 
-Sample pdf files: <a href="https://github.com/pradeepxpankaj/BillMortem/tree/master/BillMortemCore/src/main/resources/sample_pdfs"><img src="http://findicons.com/files/icons/953/cute_file/128/pdf.png" alt= "Sample pdfs" width="50px" height="50px"></img></a>
+**Sample Pdf files:** <a href="https://github.com/pradeepxpankaj/BillMortem/tree/master/BillMortemCore/src/main/resources/sample_pdfs"><img src="http://findicons.com/files/icons/953/cute_file/128/pdf.png" alt= "Sample pdfs" width="50px" height="50px"></img></a>
 
 <b>Password: 1234</b>
 
